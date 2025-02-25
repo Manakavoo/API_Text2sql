@@ -8,6 +8,7 @@ __pycache__/
 
 #added by me
 Sql.py
+fast_api.py
 docs.txt
 /test
 index.html
@@ -136,7 +137,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -177,3 +177,5 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+config.bat
+node_modules
